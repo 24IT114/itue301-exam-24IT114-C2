@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24IT114_SetB_Report - FitZone Gym & Class Booking System</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+    @page {
+      margin: 1.8cm 1.5cm;
+      size: A4;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1e293b;
+      background-color: #ffffff;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem;
+    }
+
+    .header-banner {
+      border-bottom: 2px solid #4f46e5;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .header-banner h1 {
+      font-size: 24px;
+      color: #0f172a;
+      margin: 0 0 0.5rem 0;
+      font-weight: 800;
+    }
+
+    .header-banner p {
+      margin: 0.2rem 0;
+      font-size: 14px;
+      color: #475569;
+    }
+
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+    }
+
+    .meta-table td {
+      padding: 0.6rem 1rem;
+      font-size: 13px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .meta-table td.label {
+      font-weight: 600;
+      color: #334155;
+      width: 25%;
+      background: #f1f5f9;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #1e1b4b;
+      border-left: 4px solid #4f46e5;
+      padding-left: 0.75rem;
+      margin: 2rem 0 1rem 0;
+    }
+
+    h3 {
+      font-size: 15px;
+      color: #334155;
+      margin: 1.5rem 0 0.5rem 0;
+    }
+
+    p, li {
+      font-size: 13px;
+      color: #334155;
+    }
+
+    ul, ol {
+      padding-left: 1.5rem;
+      margin: 0.5rem 0;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 12.5px;
+    }
+
+    table.data-table th, table.data-table td {
+      border: 1px solid #cbd5e1;
+      padding: 0.6rem 0.8rem;
+      text-align: left;
+    }
+
+    table.data-table th {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    code {
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      background-color: #f1f5f9;
+      color: #4f46e5;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+    }
+
+    pre {
+      background-color: #0f172a;
+      color: #f8fafc;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .screenshot-box {
+      border: 2px dashed #94a3b8;
+      background-color: #f8fafc;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      margin: 1rem 0;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .viva-card {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .viva-q {
+      font-weight: 700;
+      color: #1e293b;
+      font-size: 13px;
+      margin-bottom: 0.35rem;
+    }
+
+    .viva-a {
+      font-size: 12.5px;
+      color: #475569;
+    }
+
+    .btn-print {
+      position: fixed;
+      top: 1.5rem;
+      right: 1.5rem;
+      background-color: #4f46e5;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    @media print {
+      .btn-print {
+        display: none;
+      }
+      body {
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="btn-print" onclick="window.print()">🖨️ Print / Save as PDF</button>
+
+  <div class="header-banner">
+    <h1>ITUE301: Full Stack Web Development Practical Examination</h1>
+    <p><strong>Institution:</strong> Chandubhai S. Patel Institute of Technology (CSPIT), CHARUSAT</p>
+    <p><strong>Examination Date:</strong> 24/08/2026 | <strong>Allotted Practical:</strong> Set B (FitZone Gym System)</p>
+  </div>
+
+  <table class="meta-table">
+    <tr>
+      <td class="label">Student ID / Roll No:</td>
+      <td><strong>24IT114</strong></td>
+      <td class="label">Course Code:</td>
+      <td>ITUE301 (CE / CSE / IT / AIML)</td>
+    </tr>
+    <tr>
+      <td class="label">Set Allotted:</td>
+      <td><strong>Set B: FitZone Gym & Class Booking System</strong></td>
+      <td class="label">Max Marks:</td>
+      <td>20 Marks (4 Marks × 5 Tasks)</td>
+    </tr>
+    <tr>
+      <td class="label">GitHub Repository:</td>
+      <td><code>itue301-exam-24it114-b</code></td>
+      <td class="label">PDF Report File:</td>
+      <td><code>24IT114_SetB_Report.pdf</code></td>
+    </tr>
+  </table>
+
+  <h2>1. Problem Scenario & Objectives</h2>
+  <p>FitZone Gym previously coordinated trainer sessions and classes through WhatsApp messages, resulting in overlapping reservations and unattended slots. A complete MERN stack web application was implemented to automate class bookings, enforce member authentication, display trainer schedules, and manage gym capacity.</p>
+
+  <h2>2. Technical Architecture & Task Implementation</h2>
+
+  <h3>Task 1: React Component Architecture (4 Marks)</h3>
+  <ul>
+    <li>Reusable <code>TrainerCard.jsx</code> component accepting props: <code>name</code>, <code>specialization</code>, and <code>available</code>.</li>
+    <li>Conditional rendering implemented via an object mapping:
+      <pre><code>const AVAILABILITY_MAP = {
+  true: 'Available',
+  false: 'Fully Booked'
+};</code></pre>
+    </li>
+    <li>Distinct badge styling applied using <code>.badge-available</code> (Green) and <code>.badge-booked</code> (Red).</li>
+  </ul>
+
+  <h3>Task 2: React Routing & State Management (4 Marks)</h3>
+  <ul>
+    <li>Configured React Router routes: <code>/</code> (LoginPage), <code>/classes</code> (Protected ClassesPage), <code>/my-bookings</code> (Protected MyBookingsPage), and <code>/admin</code> (AdminPanel lazy-loaded with <code>React.lazy()</code> and <code>&lt;Suspense&gt;</code>).</li>
+    <li><code>AuthContext</code> manages global auth state <code>{ member, token, role, login, logout }</code> with session persistence.</li>
+    <li>Controlled booking form in <code>ClassesPage.jsx</code> with real-time live preview for selected trainer and time slot.</li>
+  </ul>
+
+  <h3>Task 3: Express REST API & Middleware (4 Marks)</h3>
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Method</th>
+        <th>Endpoint</th>
+        <th>Access</th>
+        <th>Description</th>
+        <th>Status Code</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>POST</strong></td>
+        <td><code>/api/v1/auth/login</code></td>
+        <td>Public</td>
+        <td>Authenticates member, returns JWT & profile</td>
+        <td>200 OK</td>
+      </tr>
+      <tr>
+        <td><strong>GET</strong></td>
+        <td><code>/api/v1/trainers</code></td>
+        <td>Public</td>
+        <td>Returns all certified trainers</td>
+        <td>200 OK</td>
+      </tr>
+      <tr>
+        <td><strong>POST</strong></td>
+        <td><code>/api/v1/bookings</code></td>
+        <td>Protected</td>
+        <td>Creates new class reservation</td>
+        <td>201 Created</td>
+      </tr>
+      <tr>
+        <td><strong>GET</strong></td>
+        <td><code>/api/v1/bookings/my</code></td>
+        <td>Protected</td>
+        <td>Returns member's populated bookings</td>
+        <td>200 OK</td>
+      </tr>
+      <tr>
+        <td><strong>PATCH</strong></td>
+        <td><code>/api/v1/bookings/:id/status</code></td>
+        <td>Protected</td>
+        <td>Updates booking status (booked/attended/cancelled)</td>
+        <td>200 OK</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ul>
+    <li>Custom <code>requestLogger</code> captures <code>[METHOD] [PATH] [STATUS] [RESPONSE-TIME ms]</code> via <code>res.on('finish')</code>.</li>
+    <li>Custom <code>authGuard</code> validates Bearer token and attaches <code>req.member</code>.</li>
+    <li>Global structured error handler captures exceptions and formats clean JSON responses.</li>
+  </ul>
+
+  <h3>Task 4: REST API Consumption in React (4 Marks)</h3>
+  <ul>
+    <li><code>useEffect()</code> hook makes <code>GET /api/v1/trainers</code> request upon component mounting.</li>
+    <li>Maintains three distinct states: <code>trainers</code> (array), <code>loading</code> (boolean), and <code>error</code> (string | null).</li>
+    <li>Real-time client-side search input filters trainers by specialization using <code>.filter()</code> without extra API calls.</li>
+  </ul>
+
+  <h3>Task 5: MongoDB Schema Design & Validation (4 Marks)</h3>
+  <ul>
+    <li>Three Mongoose schemas: <code>Member</code> (name, unique email, membershipType enum: <em>basic</em>, <em>premium</em>, <em>platinum</em>), <code>Trainer</code> (name, specialization, available), and <code>ClassBooking</code> (references to Member & Trainer, status enum: <em>booked</em>, <em>attended</em>, <em>cancelled</em>).</li>
+    <li><code>GET /api/v1/bookings/my</code> executes <code>.populate('memberId', 'name email').populate('trainerId', 'name specialization')</code>.</li>
+    <li>Validation errors are intercepted and mapped into user-readable HTTP 400 JSON responses.</li>
+  </ul>
+
+  <h2>3. Practical Execution & Screenshots Evidence</h2>
+
+  <h3>Screenshot 1: ClassesPage with Trainer Cards & Live Booking Form</h3>
+  <div class="screenshot-box">
+    [ Screenshot 1: ClassesPage showing Trainer Cards with Available / Fully Booked Badges and Client Filter ]
+  </div>
+
+  <h3>Screenshot 2: Postman Showing 201 Created on Booking API</h3>
+  <div class="screenshot-box">
+    [ Screenshot 2: POST /api/v1/bookings with Bearer Token and 201 Created Status ]
+  </div>
+
+  <h3>Screenshot 3: MongoDB Compass / Database Populated Document</h3>
+  <div class="screenshot-box">
+    [ Screenshot 3: MongoDB collections for Member, Trainer, and ClassBooking with ObjectId references ]
+  </div>
+
+  <h2>4. Viva Voce Q&A Summary</h2>
+  <div class="viva-card">
+    <div class="viva-q">Q1: Why is res.on('finish', ...) necessary in the requestLogger middleware?</div>
+    <div class="viva-a">Ans: Express middleware processes requests before the response status is generated. Attaching a listener to the 'finish' event executes after the response stream is closed, capturing the final status code and accurate duration.</div>
+  </div>
+  <div class="viva-card">
+    <div class="viva-q">Q2: How does authGuard verify JWT and attach user context?</div>
+    <div class="viva-a">Ans: It reads the Bearer token from req.headers.authorization, verifies the signature via jwt.verify(), and attaches the decoded payload to req.member for downstream controllers.</div>
+  </div>
+  <div class="viva-card">
+    <div class="viva-q">Q3: Why use client-side search filtering instead of making server requests on every keystroke?</div>
+    <div class="viva-a">Ans: Client-side filtering computes matches directly from the already-loaded React state using .filter(), eliminating network latency and avoiding unnecessary server requests.</div>
+  </div>
+
+  <h2>5. Submission Credentials & Links</h2>
+  <table class="meta-table">
+    <tr>
+      <td class="label">Roll Number:</td>
+      <td><strong>24IT114</strong></td>
+    </tr>
+    <tr>
+      <td class="label">GitHub Repository:</td>
+      <td><code>https://github.com/[your-username]/itue301-exam-24it114-b</code></td>
+    </tr>
+    <tr>
+      <td class="label">Final Commit SHA:</td>
+      <td><code>1779498c2ea23b2b9dabbcc92d51ff718ee8d330</code></td>
+    </tr>
+    <tr>
+      <td class="label">PDF Report:</td>
+      <td><code>24IT114_SetB_Report.pdf</code></td>
+    </tr>
+  </table>
+</body>
+</html>

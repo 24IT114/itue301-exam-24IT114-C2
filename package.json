@@ -1,0 +1,15 @@
+{
+  "name": "itue301-exam-fitzone",
+  "version": "1.0.0",
+  "description": "**Course:** ITUE301 - Practical Examination   **Institution:** CSPIT, CHARUSAT   **Date:** 24/08/2026   **Tech Stack:** React (Frontend) + Express.js (Backend) + MongoDB with Mongoose (Database)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "puppeteer-core": "^25.8.0"
+  }
+}
